@@ -1,0 +1,38 @@
+.bg-light {
+  background-color: #f7f7f7 !important;
+}
+
+.login-bg {
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+}
+
+.login-card {
+  width: 360px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  transition: 0.3s ease-in-out;
+}
+
+
+
+.role-selector {
+  display: inline-flex;
+  background: #f7f9fc;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.05);
+}
+
+mat-radio-button {
+  font-weight: 500;
+}
+
+mat-form-field {
+  font-size: 14px;
+}
+
+button {
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}

@@ -1,0 +1,169 @@
+<h2 class="text-center">HR TRAINING CENTER</h2>
+<div class="container card p-3">
+    <div class="row">
+
+
+        <div class="col-md-2 px-0">
+            <nav class="align-items-start p-3">
+
+                <ul class="nav nav-tabs flex-column" role="tablist">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#dashboard" data-bs-toggle="tab">
+                            <i class="fa fa-gauge me-2"></i> Dashboard
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="tab" (click)="trainings()">
+                            Trainings
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="tab" (click)="openAddTraining()">
+                            <i class="fa fa-gear me-2"></i> Manage Trainings
+                        </a>
+                    </li>
+
+
+                </ul>
+
+            </nav>
+        </div>
+
+
+        <div class="col-md-10">
+            <main class="p-4" class="tab-content">
+                <div id="dashboard" class="tab-pane active">
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-4">
+                            <div class="card p-3">
+                                <h6>Total Trainings</h6>
+                                <h2>8</h2>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card p-3">
+                                <h6>Upcoming Sessions</h6>
+                                <h2>3</h2>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card p-3">
+                                <h6>Registrations Today</h6>
+                                <h2>1</h2>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="row g-3 mb-4">
+
+                        <div class="col-md-6">
+                            <div class="card p-3">
+                                <h6>Trainings per Month</h6>
+                                <canvas id="trainingsChart" height="200"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card p-3">
+                                <h6>Mode distribution</h6>
+                                <canvas id="modeChart" height="200"></canvas>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="card p-3">
+                        <h5>Todays Trainings</h5>
+                        <table class="table table-borderless mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Title</th>
+                                    <th>Date</th>
+                                    <th>Trainer</th>
+                                    <th>Audience</th>
+                                    <!-- <th>Actions</th> -->
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr *ngFor="let dat of todyaData">
+                                    <td>{{dat?.title}}</td>
+                                    <td>{{dat?.date}}</td>
+                                    <td>{{dat?.trainer}}</td>
+                                    <td>{{dat?.audience}}</td>
+                                    <!-- <td>
+                    <i class="fa fa-edit me-3"></i>
+                    <i class="fa fa-trash"></i>
+                  </td> -->
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- <div id="interests">
+                    <h2 class="fw-bold mb-4">My Interests / Registrations</h2>
+
+
+                    <ul class="nav tabs-line">
+                        <li class="nav-item">
+                            <a class="nav-link active" data-bs-toggle="tab" href="#interested">Interested</a>
+                        </li>
+                        <li class="nav-item ms-4">
+                            <a class="nav-link" data-bs-toggle="tab" href="#registered">Registered</a>
+                        </li>
+                    </ul>
+
+                    <hr class="mt-1 mb-4">
+
+                    <div class="tab-content">
+
+                        <div class="tab-pane fade show active" id="interested">
+
+                            <div class="training-card mb-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h5 class="fw-semibold">Data Protection</h5>
+                                    <div class="text-muted">January 12, 2024, 2:00 PM</div>
+
+                                    <div class="mt-2 d-flex align-items-center gap-2">
+                                        <span class="badge-online">Online</span>
+                                        <span class="text-muted">Employees</span>
+                                    </div>
+                                </div>
+
+                                <button class="btn btn-outline-primary px-4">View</button>
+                            </div>
+
+                            <div class="training-card mb-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h5 class="fw-semibold">Effective Communication</h5>
+                                    <div class="text-muted">February 5, 2024, 11:00 AM</div>
+
+                                    <div class="mt-2 d-flex align-items-center gap-2">
+                                        <span class="badge-online">Online</span>
+                                        <span class="text-muted">Employees</span>
+                                    </div>
+                                </div>
+
+                                <button class="btn btn-outline-primary px-4">View</button>
+                            </div>
+
+                        </div>
+
+                        <div class="tab-pane fade" id="registered">
+                            <p class="text-muted">No registered trainings yet.</p>
+                        </div>
+
+                    </div>
+                </div> -->
+            </main>
+        </div>
+
+
+    </div>
+</div>

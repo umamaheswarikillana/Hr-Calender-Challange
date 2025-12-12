@@ -1,0 +1,74 @@
+<div class="d-flex justify-content-center align-items-center min-vh-100 login-bg">
+  <div class="login-card p-4 rounded shadow-lg">
+
+    <h3 class="text-center mb-4 fw-bold">Login As</h3>
+
+    <div class="card-body pt-0 mb-3 text-center">
+       <mat-radio-group [formControl]="loginType"  aria-label="Select an option" class="role-selector" (change)="clik()">
+  <mat-radio-button value="hr"> HR (Admin)</mat-radio-button>
+  <mat-radio-button value="empl">Employee</mat-radio-button>
+</mat-radio-group>
+    </div>
+
+    <form [formGroup]="loginForm">
+      <!-- Username -->
+      <mat-form-field appearance="outline" class="w-100 mb-3" *ngIf="loginType.value === 'hr'">
+        <mat-label>Username</mat-label>
+        <input matInput placeholder="Enter username" formControlName="userName"
+               required minlength="3" maxlength="12">
+
+        <mat-error *ngIf="loginForm.get('userName')?.hasError('required')">
+          Username is required
+        </mat-error>
+
+        <mat-error *ngIf="loginForm.get('userName')?.hasError('minlength')">
+          Minimum 3 characters required
+        </mat-error>
+
+        <mat-error *ngIf="loginForm.get('userName')?.hasError('maxlength')">
+          Maximum 12 characters allowed
+        </mat-error>
+      </mat-form-field>
+
+      <mat-form-field  appearance="outline" class="w-100 mb-3" *ngIf="loginType.value === 'empl'">
+        <mat-label>Employee Id</mat-label>
+        <input matInput placeholder="Enter employee Id" formControlName="empId"
+               required minlength="3" maxlength="12">
+
+        <mat-error *ngIf="loginForm.get('empId')?.hasError('required')">
+          Username is required
+        </mat-error>
+
+        <mat-error *ngIf="loginForm.get('empId')?.hasError('minlength')">
+          Minimum 3 characters required
+        </mat-error>
+
+        <mat-error *ngIf="loginForm.get('empId')?.hasError('maxlength')">
+          Maximum 12 characters allowed
+        </mat-error>
+
+      </mat-form-field>
+
+      <!-- Password -->
+      <mat-form-field appearance="outline" class="w-100 mb-4">
+        <mat-label>Password</mat-label>
+        <input matInput type="password" placeholder="Enter password"
+               formControlName="password" required>
+
+        <mat-error *ngIf="loginForm.get('password')?.hasError('required')">
+          Password is required
+        </mat-error>
+
+        <mat-error *ngIf="loginForm.get('password')?.hasError('minlength')">
+          Minimum 6 characters required
+        </mat-error>
+      </mat-form-field>
+
+      <!-- Login Button -->
+      <button mat-flat-button color="primary" class="w-100 py-2 shadow-sm rounded-pill" (click)="clickLogin()" >
+        Login
+      </button>
+    </form>
+
+  </div>
+</div>

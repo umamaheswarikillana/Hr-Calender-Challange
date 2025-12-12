@@ -1,0 +1,167 @@
+{
+  "hrAdmins": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123456",
+      "role": "HR"
+    },
+    {
+      "id": "2",
+      "username": "hr",
+      "password": "123456",
+      "role": "Admin"
+    }
+  ],
+  "employees": [
+    {
+      "id": "12",
+      "name": "John",
+      "dept": "IT",
+      "empId":123,
+      "password":"ahi123"
+    },
+    {
+      "id": "13",
+      "name": "Mahi",
+      "dept": "IT",
+      "empId":113,
+      "password":"hai78"
+    }
+  ],
+  "trainings": [
+    {
+      "title": "Angular Basics",
+      "mode": "Online",
+      "trainer": "John Doe",
+      "description": "Learn Angular fundamentals.",
+      "date": "2025-02-10",
+      "time": "10:00",
+      "audience": "Developers",
+      "maxParticipants": 17,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "Advanced RxJS",
+      "description": "Deep dive into Observables and Operators.",
+      "trainer": "Sarah Smith",
+      "date": "2025-02-12",
+      "time": "2:00",
+      "mode": "Offline",
+      "audience": "Frontend Engineers",
+      "maxParticipants": 20
+    },
+    {
+      "id": "",
+      "title": "Angular latest Vesrion",
+      "mode": "Online",
+      "trainer": "John Doe",
+      "description": "about version changes and learning concepts",
+      "date": "2025-12-12",
+      "time": "11:55",
+      "audience": "Developers",
+      "maxParticipants": 3
+    },
+    {
+      "id": 12,
+      "title": "Leadership Skills",
+      "mode": "Online",
+      "trainer": "John Doe",
+      "description":"how to improve leadership skills",
+      "date": "2025-12-12",
+      "time": "11:55",
+      "audience": "All Team Leads",
+      "maxParticipants": 30
+    },
+    {
+      "id": 22,
+      "title": "Technical",
+      "mode": "Online",
+      "trainer": "Sarah Smith",
+      "description":"all about Techincal related issues and topics",
+      "date": "2025-12-12",
+      "time": "11:55",
+      "audience": "Tech Team",
+      "maxParticipants": 20
+    }
+  ],
+  "todaysTrainings":[
+    {
+      "id": 1,
+      "title": "Leadership Skills",
+      "mode": "Online",
+      "trainer": "John Doe",
+      "date": "2025-12-12",
+      "time": "11:55",
+      "audience": "All Team Leads",
+      "maxParticipants": 30
+    },
+    {
+      "id": 2,
+      "title": "Technical",
+      "mode": "Online",
+      "trainer": "Sarah Smith",
+      "date": "2025-12-12",
+      "time": "11:55",
+      "audience": "Tech Team",
+      "maxParticipants": 20
+    }
+  ],
+  "emplTrainings": [
+    {
+      "id": 1,
+      "title": "PHP",
+      "mode": "Offline",
+      "trainer": "John Doe",
+      "description": "Intro to PHP",
+      "date": "2025-01-10",
+      "time": "10:00",
+      "audience": "Developers",
+      "maxParticipants": 50,
+
+      "interestedEmployees": [
+        { "empId": 113, "name": "Mahi", "status": "interested", "Dept":"IT", "role":"frontend"}
+      ],
+      "registeredEmployees": [
+        { "empId": 102, "name": "Rahul", "status": "registered", "Dept":"IT", "role":"frontend" }
+      ]
+    },
+     {
+      "id": 12,
+      "title": "Angular Basics",
+      "mode": "Online",
+      "trainer": "Sarah Smith",
+      "description": "Intro to Angular",
+      "date": "2025-01-10",
+      "time": "10:00",
+      "audience": "Developers",
+      "maxParticipants": 50,
+
+      "interestedEmployees": [
+        { "empId": 11, "name": "Harsha", "status": "interested", "Dept":"IT","role":"Php" }
+      ],
+      "registeredEmployees": [
+        { "empId": 12, "name": "sai", "status": "registered", "Dept":"IT", "role":"Sqldeveloper" }
+      ]
+    },
+     {
+      "id": 2,
+      "title": "SQL Basics",
+      "mode": "Online",
+      "trainer": "John Doe",
+      "description": "Intro to SQL",
+      "date": "2025-01-10",
+      "time": "10:00",
+      "audience": "Developers",
+      "maxParticipants": 50,
+
+      "interestedEmployees": [
+        { "empId": 121, "name": "Mahi", "status": "interested", "Dept":"IT","role":"frontend" }
+      ],
+      "registeredEmployees": [
+        { "empId": 112, "name": "Ravi", "status": "registered", "Dept":"IT" , "role":"Backend"}
+      ]
+    }
+  ]
+}
