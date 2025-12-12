@@ -11,49 +11,33 @@ ng serve
 ```
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+HR Training Calendar – Angular Project
 
-## Code scaffolding
+A functional HR Training Calendar application built using Angular and a mock backend powered by json-server. This project enables HR teams to manage training sessions, while employees can view and register for upcoming trainings.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+1)HR (Admin) Create, edit, delete training sessions Filter/search sessions
 
-```bash
-ng generate component component-name
-```
+Manage details: Title, Trainer, Description, Date, Time, Mode, Audience, Max Participants
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Employee: View trainings in list or calendar view Read full training details Mark Interested or Register
 
-```bash
-ng generate --help
-```
+Tech Stack: Angular (latest) json-server (mock backend) Angular Material / CSS Reactive Forms routing&services
 
-## Building
+Project structure /src /app /Hr ||--HR dashboard ||--hr Trainings ||-- hr manage trainings //employee ||-- employee compoenent /services /models /pages db.json README.md
 
-To build the project run:
+How to Run the Project --> Start JSON Server (Backend)
 
-```bash
-ng build
-```
+My project uses a mock API from db.json.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Run this command:
 
-## Running unit tests
+json-server --watch db.json --port 3000
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+This will start the mock backend at:
 
-```bash
-ng test
-```
+http://localhost:3000
 
-## Running end-to-end tests
+Example API endpoints:
 
-For end-to-end (e2e) testing, run:
+GET /trainings POST /trainings PUT /trainings/:id DELETE /trainings/:id GET /employees
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
